@@ -6,6 +6,23 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 This repository links to each of the other repositories making up the IN-CORE code. You can find more details about the changes for  each of the components of IN-CORE in their respective repositories.
 
+## [6.4.0] - 2026-12-17
+
+IN-CORE v6.4.0 has been released. This release includes the following updates:
+
+- pyIncore v1.23.0
+- Improved authentication system and approval process
+
+Please visit https://tools.in-core.org for detailed information on changes to each component.
+
+Some highlights of this release are as follows:
+
+- pyIncore v1.23.0
+  - Minimum Python raised to 3.11, NumPy to 2.4 and Pyomo to 6.10.1
+  - Added support for pandas 3, updated CGE and building recovery analyses for pandas 3
+  - Fixed security vulnerabilities (e.g. CVE-2026-111497)
+
+
 ## [6.3.0] - 2025-12-15
 
 IN-CORE v6.3.0 has been released. This release includes the following updates:

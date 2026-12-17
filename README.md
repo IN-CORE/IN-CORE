@@ -23,19 +23,19 @@ Licensing in this repository is split by content type:
 
 ## Current Release
 
-This is the list of releases for IN-CORE v6.3.0
+This is the list of releases for IN-CORE v6.4.0
 
 | module | version |
 | ------ | ------- |
 | incore-auth | 1.7.1 |
 | incore-docs | v4.16.0 |
-| incore-helm | 1.38.0 |
+| incore-helm | 1.40.0 |
 | incore-lab | v1.11.0 |
 | incore-services | v1.30.0 |
 | incore-studio | v1.2.0 |
 | incore-ui | v1.16.0 |
 | plotting-service | v1.11.0 |
-| pyincore | v1.22.0 |
+| pyincore | v1.23.0 |
 | pyincore-data | v1.0.0 |
 | pyincore-incubator | v0.1.0 |
 | pyincore-viz | v1.12.0 |
